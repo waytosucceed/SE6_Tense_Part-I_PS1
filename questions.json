@@ -1,0 +1,209 @@
+{
+  "heading": "SE6_Tense Part-I (MCQs)",
+  "topics": [
+    {
+      "heading": "Tense Part-I",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Which of the following sentences correctly uses the simple present tense?"
+    ],
+    "options": [
+      { "text": "My brother study late every night." },
+      { "text": "My brother studies late every night." },
+      { "text": "My brother is studying late every night." },
+      { "text": "My brother studied late every night." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Choose the correct option to complete the sentence in the simple present tense.<br>\"The manager usually ___ the meeting on Mondays.\""
+    ],
+    "options": [
+      { "text": "conduct" },
+      { "text": "conducts" },
+      { "text": "conducting" },
+      { "text": "conducted" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which of the following sentences is incorrectly written in the simple present tense?"
+    ],
+    "options": [
+      { "text": "The sun rises in the east." },
+      { "text": "She does not understand the rule." },
+      { "text": "He do not finish his homework." },
+      { "text": "They prefer coffee to tea." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Which of the following sentences correctly uses the simple past tense?"
+    ],
+    "options": [
+      { "text": "We eat dinner early yesterday." },
+      { "text": "We eats dinner early yesterday." },
+      { "text": "We ate dinner early yesterday." },
+      { "text": "We are eating dinner early yesterday." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Choose the correct option to complete the sentence in the simple past tense.<br>\"She ___ the door and left the room.\""
+    ],
+    "options": [
+      { "text": "open" },
+      { "text": "opens" },
+      { "text": "opened" },
+      { "text": "opening" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Which of the following sentences uses the simple past tense incorrectly?"
+    ],
+    "options": [
+      { "text": "They visited the museum last week." },
+      { "text": "He did not complete the assignment." },
+      { "text": "She did not wrote the report." },
+      { "text": "I met him after school." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which of the following sentences correctly uses the simple future tense?"
+    ],
+    "options": [
+      { "text": "They finish the work tomorrow." },
+      { "text": "They finished the work tomorrow." },
+      { "text": "They will finish the work tomorrow." },
+      { "text": "They are finishing the work tomorrow." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Choose the correct option to complete the sentence in the simple future tense.<br>\"We ___ ready before the guests arrive.\""
+    ],
+    "options": [
+      { "text": "were" },
+      { "text": "are" },
+      { "text": "will be" },
+      { "text": "have been" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which of the following sentences is incorrect in the simple future tense?"
+    ],
+    "options": [
+      { "text": "I will call you later." },
+      { "text": "She will not attend the event." },
+      { "text": "They will be late today." },
+      { "text": "He will going to school tomorrow." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Why is the following sentence in the simple past tense?<br>\"The students submitted the assignment on Friday.\""
+    ],
+    "options": [
+      { "text": "It describes a routine action." },
+      { "text": "It shows an action completed at a specific time in the past." },
+      { "text": "It predicts a future event." },
+      { "text": "It expresses a general truth." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Complete the sentence using the correct option.<br>\"After months without funding or new leadership, the once-successful club appeared completely _________, with members slowly leaving and activities coming to a halt.\""
+    ],
+    "options": [
+      { "text": "Extricate" },
+      { "text": "Stoical" },
+      { "text": "Moribund" },
+      { "text": "Disconcerted" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What does the word \"extricate\" most nearly mean?"
+    ],
+    "options": [
+      { "text": "To remain calm in difficult situations" },
+      { "text": "To confuse or unsettle someone" },
+      { "text": "To guide something carefully through danger" },
+      { "text": "To free oneself from a difficult or entangled situation" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Complete the sentence using the correct option.<br>\"During the financial crisis, the principal reminded staff that their responsibility was to ________ and avoid making rushed decisions that could worsen the situation.\""
+    ],
+    "options": [
+      { "text": "Steady the ship" },
+      { "text": "Disconcerted" },
+      { "text": "Extricate" },
+      { "text": "Moribund" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "What does the idiom \"keep a steady hand\" suggest in a challenging situation?"
+    ],
+    "options": [
+      { "text": "Avoid involvement and let others decide" },
+      { "text": "Respond emotionally to show concern" },
+      { "text": "Remain calm and act with careful control" },
+      { "text": "Accept failure without resistance" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Complete the sentence using the correct option.<br>\"Despite harsh criticism and unexpected setbacks, the captain remained _________, refusing to show fear or frustration in front of the crew.\""
+    ],
+    "options": [
+      { "text": "Disconcerted" },
+      { "text": "Stoical" },
+      { "text": "Moribund" },
+      { "text": "Extricate" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+
+    }
+  ]
+}
